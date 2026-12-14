@@ -10,6 +10,8 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-414B2D?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sunbal-sharif/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Explore_My_Work-C5A55A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sunbal-portfolio.netlify.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-Projects-24292E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sunbalsharif52)
+[![Upwork](https://img.shields.io/badge/Upwork-Hire_Me-414B2D?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01c9279d79afbd702b)
+[![Fiverr](https://img.shields.io/badge/Fiverr-My_Services-C5A55A?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/sunbalsharif)
 
 </div>
 
@@ -78,8 +80,8 @@ I am passionate about transforming raw data into actionable insights through sta
 
 | Project | Description | Technologies |
 |---|---|---|
-| [Mobile Sales Analytics Dashboard](https://github.com/sunbalsharif52/mobile-sales-analytics-dashboard) | Interactive sales dashboard featuring KPIs, sales trends, regional performance and year-over-year comparisons. | Power BI, DAX, Power Query |
-| [Sales Executive Performance Dashboard](https://github.com/sunbalsharif52/sales-insights-excel-dashboard) | Automated dashboard for sales performance, target achievement and regional analysis. | Excel, VBA, Pivot Tables |
+| [Mobile Sales Analytics Dashboard](https://github.com/sunbalsharif52/mobile-sales-analytics-dashboard) | Interactive sales dashboard featuring KPIs, sales trends, regional performance, and year-over-year comparisons. | Power BI, DAX, Power Query |
+| [Sales Executive Performance Dashboard](https://github.com/sunbalsharif52/sales-insights-excel-dashboard) | Automated dashboard for sales performance, target achievement, and regional analysis. | Excel, VBA, Pivot Tables |
 | [Hospital Emergency Room Dashboard](https://github.com/sunbalsharif52/hospital-ER-dashboard) | Healthcare dashboard focused on emergency department analytics. | Dashboard Analytics |
 | [HR Analytics & Data Visualization](https://github.com/sunbalsharif52/CodeAlpha_Data_Visualization) | Exploratory visualization of the IBM HR Analytics dataset. | Python, Jupyter Notebook |
 
@@ -151,6 +153,30 @@ Nearly nine years of experience in academic leadership, institutional management
 
 ---
 
+## Freelance Services
+
+I am available for freelance projects involving data analytics, business intelligence, statistical analysis, and quantitative research.
+
+| Service | Tools & Methods |
+|---|---|
+| Data Cleaning & Processing | Python, Pandas, Excel, SQL |
+| Exploratory Data Analysis | Python, Pandas, NumPy |
+| Interactive Dashboards | Power BI, Excel, DAX, Power Query |
+| Statistical & Econometric Analysis | SPSS, Stata, Python, Regression, ANOVA |
+| Machine Learning & Predictive Modelling | Scikit-learn, Regression, Classification, Clustering |
+| Data Visualization & Reporting | Matplotlib, Seaborn, Power BI, Excel |
+| Economic & Business Data Analysis | Quantitative Research, Statistical Modelling, KPI Analysis |
+
+<div align="center">
+
+[![Hire Me on Upwork](https://img.shields.io/badge/Hire_Me_on_Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01c9279d79afbd702b)
+
+[![Find Me on Fiverr](https://img.shields.io/badge/Find_Me_on_Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/sunbalsharif)
+
+</div>
+
+---
+
 ## GitHub Statistics
 
 <div align="center">
@@ -172,6 +198,12 @@ I am open to professional opportunities, freelance analytics projects, research 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Sunbal_Sharif-414B2D?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sunbal-sharif/)
 
 [![Portfolio](https://img.shields.io/badge/Visit_My_Portfolio-C5A55A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sunbal-portfolio.netlify.app/)
+
+[![Upwork](https://img.shields.io/badge/Upwork-Hire_Me-414B2D?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01c9279d79afbd702b)
+
+[![Fiverr](https://img.shields.io/badge/Fiverr-My_Services-C5A55A?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/sunbalsharif)
+
+[![Email](https://img.shields.io/badge/Email-Contact_Me-414B2D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sunbalsharif52@gmail.com)
 
 ---
 
